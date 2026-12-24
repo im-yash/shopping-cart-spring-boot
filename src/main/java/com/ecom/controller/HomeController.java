@@ -90,7 +90,11 @@ public class HomeController {
 	
 	@GetMapping("/hello")
 	public String hello() {
+<<<<<<< HEAD
 		return "return hello for feature branch Yash";
+=======
+		return "return hello for feature branch team";
+>>>>>>> origin/main
 	}
 
 	@GetMapping("/signin")
